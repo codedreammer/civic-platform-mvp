@@ -1,0 +1,10 @@
+fastapi==0.108.0
+uvicorn[standard]==0.24.0
+# amazonq-ignore-next-line
+# amazonq-ignore-next-line
+python-multipart==0.0.7
+sqlalchemy==2.0.23
+python-jose[cryptography]==3.3.1
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+pydantic[email]==2.5.0
